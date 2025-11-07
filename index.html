@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family:Arial, Helvetica, sans-serif;
+            background:linear-gradient();
+            justify-content:center;
+            display:flex;
+            align-items:center;
+            height:100vh;
+        }
+        .form-container {
+            background-color:aliceblue;
+            padding:25px;
+            border-radius:15px;
+            width:350px;
+        }
+        h1 {
+            text-align:center;
+            color:black;
+            margin-bottom:20px;
+        }
+        label {
+            font-weight:bold;
+            display:block;
+            margin-top:10px;
+        }
+        
+    
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h1>Student registration</h1>
+        <form>
+            <label>Name:</label>
+            <input type="text" name="name" required>
+            <label>Email:</label>
+            <input type="tel" name="phone" required>
+            <label>Gender:</label>
+            <div class="gender">
+                <label><input type="radio" name="gender" value="male">Male</label>
+                <label><input type="radio" name="gender" value="female">Female</label>
+            </div>
+            <label>Course:</label>
+            <select name="course" required>
+                <option value="  ">select course</option>
+                <option value="bca">BCA</option>
+                <option value="bsc">BSC</option>
+                <option value="btech">B.Tech</option>
+                <option value="mca">MCA</option>
+            </select>
+            <label>Dtae of birth:</label>
+            <input type="data" name="dob">
+            <label>Address:</label>
+            <textarea name="address" rows="2"></textarea>
+            <label>Password:</label>
+            <input type="password" name="password" required>
+            <label>Confirm password:</label>
+            <input type="password" name="confirm password" reqiured>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    
+</body>
+</html>
